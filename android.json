@@ -1,4 +1,6 @@
 {
   "schema": 1,
-  "version": "2.0.16"
+  "version": "2.0.17",
+  "revision": "402967e04ef8bf04765b93c6c4a5326d7d209529",
+  "sha256": "c7dec788d9edb105f0bd133b8ef9bf81a8c2aa50d7abdba4f1d7855942eb76e6"
 }
